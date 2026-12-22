@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Беспроводные наушники Pro", "price": 12990, "img": "https://technolove.ru/upload/iblock/29e/twrl83vm893rhxb64q231x9bwxsqhsun.jpeg" },
+  { "id": 2, "title": "Смарт-часы Ultra", "price": 8490, "img": "https://media.mts.ru/upload/contents/10544/top-luchshih-umnyh-chasov9.jpg" },
+  { "id": 3, "title": "Фитнес-браслет Active", "price": 2990, "img": "https://avatars.mds.yandex.net/get-mpic/16469556/2a0000019c9f2032f367f038bf3b2a0c4976/orig" },
+  { "id": 4, "title": "Умная колонка Mini", "price": 5490, "img": "https://avatars.mds.yandex.net/get-mpic/18145759/2a0000019cbe58822fbbef26f5dcf79a0774/orig" },
+  { "id": 5, "title": "Пауэрбанк 20000 mAh", "price": 3490, "img": "https://image.made-in-china.com/2f0j00YlRotHgcIBbG/New-Wholesale-Super-Fast-Charge-Pd-Charging-Bank-20000mAh-Power-Bank.webp" },
+  { "id": 6, "title": "Кабель USB-C, 2 метра", "price": 990, "img": "https://avatars.mds.yandex.net/get-mpic/11408907/2a0000019993ed83cad6927b3c8c04fe8e3d/orig" }
+]
